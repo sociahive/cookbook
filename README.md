@@ -33,6 +33,7 @@ example output. Pick the one that matches the job you want done.
 | 01 | [Auto-reply to Instagram comments mentioning "price"](./01-auto-reply-instagram-comments/) | AI user | MCP via your AI tool |
 | 02 | [Schedule a week of posts from a CSV](./02-schedule-week-of-posts-from-csv/) | Developer | REST API, Python + Node |
 | 03 | [Daily performance recap from your AI tool](./03-daily-performance-recap/) | Power user | MCP via your AI tool |
+| 04 | [Clean up a YouTube channel](./04-clean-up-youtube-channel/) | Creator, agency | MCP via your AI tool |
 
 ## Conventions
 
